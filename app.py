@@ -4,8 +4,7 @@ from spotipy.oauth2 import SpotifyOAuth
 from collections import Counter
 
 # Configurazione credenziali
-cid = "10bdffe5a2614b91a2409232856731ad"
-secret = "3dc78686353c4ef9bf10cd2d4799dcdc"
+
 redirect_url = "https://google.com"  
 permessi = "user-top-read"
 
